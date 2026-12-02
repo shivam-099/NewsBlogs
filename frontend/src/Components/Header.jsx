@@ -1,6 +1,13 @@
+import { FiSearch } from "react-icons/fi";
+import { FaUserCircle } from "react-icons/fa";
+
 const Header = () => {
   return (
-    <div>Header</div>
+    <div className="h-28 flex items-center justify-between px-[10%] border border-b">
+        <FiSearch className="text-xl" />
+        <h1 className="text-5xl font-serif font-[950]">NewsBlog.</h1>
+        <FaUserCircle className="text-[#963F2D] text-2xl" />
+    </div>
   )
 }
 

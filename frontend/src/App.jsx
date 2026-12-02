@@ -1,6 +1,12 @@
+import Header from "./Components/Header"
+import Navbar from "./Components/Navbar"
+
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+      <Header />
+      <Navbar />
+    </div>
   )
 }
 
