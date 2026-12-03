@@ -7,7 +7,9 @@ const App = () => {
     <div>
       <Header />
       <Navbar />
-      <Post />
+      <div className="flex items-center justify-center ">
+        <Post />
+      </div>
     </div>
   )
 }
