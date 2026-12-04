@@ -1,6 +1,6 @@
 const Post1 = () => {
   return (
-    <div className="w-7/12 border-b  pb-10">
+    <div className="w-7/12 border-b">
       <div className="flex flex-col py-10 gap-3 ">
         <h4 className="font-serif font-bold tracking-widest text-xl -mb-2">Technology :</h4>
         <h1 className="text-4xl font-semibold font-serif">The Argument for Letting AI Burn It All Down</h1>
