@@ -1,13 +1,14 @@
-import { HiOutlineCurrencyDollar } from "react-icons/hi2";
+import { IoMdAdd } from "react-icons/io";
 import { LuFacebook } from "react-icons/lu";
 import { FaXTwitter } from "react-icons/fa6";
 import { FaInstagram } from "react-icons/fa";
 import { PiTiktokLogo } from "react-icons/pi";
+import { Link } from "react-router";
 
 const Navbar = () => {
   return (
     <div className="font-sans flex justify-between px-[10%] border border-b h-16">
-        <h3 className="uppercase flex items-center gap-1 text-gray-600 font-semibold"><HiOutlineCurrencyDollar className="text-lg" /><span className="text-sm">subscribe</span></h3>
+        <Link to="/new-post" className="uppercase flex items-center gap-1 text-gray-600 font-semibold"><IoMdAdd className="text-lg" /><span className="text-sm">NewPost</span></Link>
         <nav className="uppercase flex items-center gap-8 font-semibold text-md text-gray-800">
             <a className="text-[#963F2D]" href="">Home</a>
             <a href="">Lifestyle</a>
