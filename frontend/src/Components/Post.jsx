@@ -6,7 +6,7 @@ const Post = ({data}) => {
 
         <div key={index} className="w-7/12 border-b">
           <div className="flex flex-col py-10 gap-3 ">
-            <h4 className="font-serif font-bold tracking-widest text-xl -mb-2">{news.genre} :</h4>
+            <h4 className="font-serif font-bold tracking-widest text-xl bg-gray-100 px-2 py-1 rounded -mb-2">{news.genre} :</h4>
             <h1 className="text-4xl font-semibold font-serif">{news.title}</h1>
             <div className="flex  justify-between">
               <span className="text-gray-700 text-xs tracking-wider font-semibold px-1">{news.publish_at}</span>
