@@ -1,6 +1,7 @@
 import { Route, Routes } from "react-router"
 import NewPost from "./Components/NewPost"
 import Home from "./Components/Home"
+import Details from "./Components/Details"
 
 const App = () => {
   return (
@@ -8,6 +9,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path='/new-post' element={<NewPost />}/>
+        <Route path="/details" element={<Details />}/>
       </Routes>
     </div>
   )

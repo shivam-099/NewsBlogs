@@ -1,21 +1,23 @@
+import { Link } from "react-router"
+
 const Post = ({data}) => {
   return (
     <>
     {
       data.map((news,index) => (
 
-        <div key={index} className="w-7/12 border-b">
-          <div className="flex flex-col py-10 gap-3 ">
+        <Link to="" key={index} className="w-7/12 border-b pb-10">
+          <div className="flex flex-col py-10 gap-4 ">
             <h4 className="font-serif font-bold tracking-widest text-xl bg-gray-100 px-2 py-1 rounded -mb-2">{news.genre} :</h4>
             <h1 className="text-4xl font-semibold font-serif">{news.title}</h1>
             <div className="flex  justify-between">
               <span className="text-gray-700 text-xs tracking-wider font-semibold px-1">{news.publish_at}</span>
-              <span className="text-gray-700 text-sm font-playfair i font-semibold px-1" ><i>{news.author}</i></span>
+              <span className="text-gray-700 text-sm font-playfair i font-semibold px-1" ><i>- {news.author}</i></span>
             </div>
             <img className="h-96 w-full rounded-lg" src="https://media.wired.com/photos/68e83fefb02e55ff56b21b54/3:2/w_2240,c_limit/WIRED-AI-as_Normal_Blue_2.jpg" alt="" />
-            <p className="font-sans text-lg font-semibold text-gray-900 py-2">... {news.content}</p>
+            
           </div>
-        </div>
+        </Link>
 
       ))
     }

@@ -19,7 +19,7 @@ const Home = () => {
     <Header />
     <Navbar />
     <div className="flex flex-col items-center">
-        <Post1 />
+        {/* <Post1 /> */}
         <Post data={news}/>
     </div>
     </>
