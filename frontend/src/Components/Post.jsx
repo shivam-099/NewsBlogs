@@ -10,7 +10,7 @@ const Post = ({data}) => {
 
         <Link to="/full-story" key={index} className="w-9/12 border-b">
           <div className="flex flex-col py-10 gap-6 ">
-            <h4 className="font-serif font-bold tracking-widest text-xl bg-gray-100 px-2 py-1 rounded -mb-2">{news.genre} :</h4>
+            <h4 className="font-serif font-bold tracking-widest text-xl bg-gray-100 px-5 py-3 rounded -mb-2">{news.genre} :</h4>
             <h1 className="text-5xl font-semibold font-serif">{news.title}</h1>
             <div className="flex  justify-between">
               <span className="text-gray-700 text-xs tracking-wider font-semibold px-1">{news.publish_at}</span>
@@ -18,9 +18,9 @@ const Post = ({data}) => {
             </div>
             <img className="h-[500px] w-full rounded-lg" src="https://media.wired.com/photos/68e83fefb02e55ff56b21b54/3:2/w_2240,c_limit/WIRED-AI-as_Normal_Blue_2.jpg" alt="" />
             
-            <div className="flex justify-end items-center gap-2 text-sm font-semibold tracking-wider uppercase mt-1">
+            <div className="flex justify-end items-center gap-2 text-sm tracking-wider uppercase mt-1 px-5">
               
-              <span className="flex items-center gap-2 text-lg">Read Full Story<GoArrowUpRight /></span>
+              <span className="flex items-center gap-2 text-[#4B1F16] font-bold  text-lg">Read Full Story<GoArrowUpRight /></span>
             </div>
           </div>
         </Link>
