@@ -1,6 +1,6 @@
 const Details = () => {
   return (
-    <div className="bg-gray-100">
+    <div className="bg-gray-100 ">
       <main className="px-[10%] py-16">
         <div className="">
 
@@ -39,29 +39,6 @@ const Details = () => {
 
             <p className="text-lg leading-[2] text-gray-700 mt-8">The future is not something we simply wait for. It is something we build through our decisions, creativity, and willingness to explore new possibilities.</p>
 
-            <div className="mt-14 bg-white border border-gray-200 rounded-2xl p-7 sm:p-9">
-              <p className="text-xs uppercase tracking-[0.25em] text-gray-400 mb-5">Written by</p>
-
-              <div className="flex items-center justify-between gap-5">
-                <div className="flex gap-7">
-                  <div className="w-16 h-16 rounded-full bg-black text-white flex items-center justify-center text-2xl font-serif">S</div>
-
-                  <div>
-                    <h3 className="font-serif text-2xl">Shivam Mohan</h3>
-                    <p className="text-sm text-gray-500 mt-1">Exploring technology, development and ideas.</p>
-                  </div>
-                </div>
-                <div className="flex flex-col sm:items-end gap-1">
-                  <span className="text-xs text-gray-500 tracking-widest uppercase">
-                    Published
-                  </span>
-                  <span className="text-sm font-medium ">
-                    December 01, 2026 · 02:45 PM
-                  </span>
-                </div>
-              </div>
-              
-            </div>
           </article>
 
 
@@ -89,6 +66,33 @@ const Details = () => {
           </aside>
         </div>
       </main>
+
+      <div className="flex justify-center pb-20">
+        <div className="bg-white border border-gray-200 rounded-2xl p-7 w-[85%] ">
+          <p className="text-xs uppercase tracking-[0.35em] text-gray-400 mb-5">Posted by</p>
+
+          <div className="flex items-center justify-between gap-5">
+            <div className="flex gap-7">
+              <div className="w-16 h-16 rounded-full bg-black text-white flex items-center justify-center text-2xl font-serif">S</div>
+
+              <div>
+                <h3 className="font-serif text-2xl">Shivam Mohan</h3>
+                <p className="text-sm text-gray-500 mt-1">Exploring technology, development and ideas.</p>
+              </div>
+            </div>
+            <div className="flex flex-col sm:items-end gap-1">
+              <span className="text-xs text-gray-500 tracking-widest uppercase">
+                Published
+              </span>
+              <span className="text-sm font-medium ">
+                December 01, 2026 · 02:45 PM
+              </span>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+
     </div>
   )
 }
