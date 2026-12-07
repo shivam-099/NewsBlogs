@@ -3,6 +3,7 @@ import Header from "./Header";
 import Navbar from "./Navbar";
 import Post from "./Post";
 import Post1 from "./Post1";
+import Footer from "./Footer";
 
 const Home = () => {
 
@@ -22,6 +23,7 @@ const Home = () => {
         {/* <Post1 /> */}
         <Post data={news}/>
     </div>
+    <Footer />
     </>
   )
 }

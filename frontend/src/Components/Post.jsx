@@ -10,11 +10,11 @@ const Post = ({data}) => {
 
         <Link to="/full-story" key={index} className="w-9/12 border-b">
           <div className="flex flex-col py-10 gap-6 ">
-            <h4 className="font-serif font-bold tracking-widest text-xl bg-gray-100 px-5 py-3 rounded -mb-2">{news.genre} :</h4>
-            <h1 className="text-5xl font-semibold font-serif">{news.title}</h1>
+            <h4 className="font-serif font-bold text-xl bg-gray-100 px-5 py-3 rounded tracking-[0.25rem] uppercase -mb-2">{news.genre} :</h4>
+            <h1 className="text-5xl font-semibold tracking-[0.25rem] uppercase font-serif">{news.title}</h1>
             <div className="flex  justify-between">
               <span className="text-gray-700 text-xs tracking-wider font-semibold px-1">{news.publish_at}</span>
-              <span className="text-gray-700 text-sm font-playfair i font-semibold px-1" ><i>- {news.author}</i></span>
+              <span className="text-gray-700 text-sm font-playfair tracking-[0.1rem] font-semibold px-1" ><i>- {news.author}</i></span>
             </div>
             <img className="h-[500px] w-full rounded-lg" src="https://media.wired.com/photos/68e83fefb02e55ff56b21b54/3:2/w_2240,c_limit/WIRED-AI-as_Normal_Blue_2.jpg" alt="" />
             
