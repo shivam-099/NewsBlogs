@@ -31,7 +31,7 @@ const Post = ({data}) => {
             <div className="flex items-center justify-center">
               <img className="h-[500px] w-5/6 rounded-lg object-cover" src={news.image} alt="" />
             </div>
-            <h2 className="text-xl font-serif tracking-[0.07rem]">{news.short_description}</h2>
+            <h2 className="text-xl font-serif tracking-[0.07rem]">{news.short_description} ...</h2>
             
             <div className="flex justify-end items-center gap-2 text-sm tracking-wider uppercase mt-1 px-5">
               
