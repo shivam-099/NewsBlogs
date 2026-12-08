@@ -33,14 +33,18 @@ const Details = ({data}) => {
         </div>
 
         <div className="mt-12 flex justify-center flex-col items-center ">
-          <img className="w-[90%] h-[450px] rounded-xl" src="https://media.wired.com/photos/68e83fefb02e55ff56b21b54/3:2/w_2240,c_limit/WIRED-AI-as_Normal_Blue_2.jpg" alt="Artificial Intelligence"/>
+          <img className="w-[90%] h-[650px] rounded-xl" src={selectedNews?.image} alt="Artificial Intelligence"/>
         </div>
-        <p className="text-xs text-gray-500 mt-4 tracking-wider text-right italic">Exploring the evolving relationship between humans and AI.</p>
+        {/* <p className="text-xs text-gray-500 mt-4 tracking-wider text-right italic">Exploring the evolving relationship between humans and AI.</p> */}
+
+        <div className="flex justify-end">
+          <p className="w-5/6 text-xs text-gray-500 mt-4 tracking-wider text-right italic">{selectedNews.short_description}</p>
+        </div>
 
         <div className="grid grid-cols-1 gap-12 mt-10">
 
           <article className="w-5/6">
-            <p className="mt-8 text-lg text-gray-500 font-light first-letter:text-3xl first-letter:font-bold ">{selectedNews?.content}</p>
+            <p className="mt-8 text-lg text-gray-700 font-light first-letter:text-3xl first-letter:font-bold first-letter: ">{selectedNews?.content}</p>
 
             <p className="text-lg leading-[2] text-gray-700 mt-8">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque alias esse modi quod sint, repellendus voluptatem dolore aut in soluta impedit aliquam tempora maxime! Debitis fuga quibusdam asperiores beatae nulla.</p>
 

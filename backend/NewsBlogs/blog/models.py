@@ -6,6 +6,7 @@ class News(models.Model):
     author = models.CharField(max_length=200)
     content = models.TextField()
     genre = models.CharField(max_length=100)
+    short_description = models.CharField(max_length=1000, blank=True, null=True)
     publish_at = models.DateTimeField(auto_now_add=True,blank=True, null=True)
     image = models.ImageField(upload_to='media/', null=True, blank=True)
 
