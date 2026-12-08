@@ -21,10 +21,10 @@ const Details = ({data}) => {
   // );
 
   return (
-    <div className="bg-gray-50 px-[7%]">
+    <div className="bg-gray-50">
       <main className="px-[10%] py-8">
-        <div className="">
-          <div className="flex items-center gap-3 mb-6 flex justify-between">
+        <div className="border rounded-xl px-20 py-7">
+          <div className="flex items-center gap-3 mb- flex justify-between">
             <span className="text-2xl uppercase tracking-[0.45em] font-bold">{selectedNews?.genre}</span>
             <Link to="/" className="border border-gray-300 font-semibold rounded-full px-4 py-2.5 text-sm hover:bg-black hover:text-white tracking-[0.15rem] transition flex items-center gap-2"><MdKeyboardArrowLeft className="text-xl"/>Back to Home page</Link>
           </div>

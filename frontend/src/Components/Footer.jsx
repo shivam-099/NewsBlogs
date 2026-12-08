@@ -1,62 +1,24 @@
 import { FaGithub } from "react-icons/fa";
+import { Link } from "react-router";
 
 const Footer = () => {
   return (
 
-    <footer className="text-gray-600 body-font">
-        <div className="container px-5 pt-24 mx-auto">
-            <div className="flex flex-wrap md:text-left text-center order-first">
-            <div className="lg:w-1/4 md:w-1/2 w-full px-4">
-                <h2 className="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">CATEGORIES</h2>
+    <footer className="h-[350px] flex border-t flex-col justify-end text-gray-600 body-font">
+        <div className="container px-5  mx-auto">
+            <div className="flex flex-wrap justify-between px-20">
+            <div className="lg:w-1/4 md:w-1/2 flex flex-col justify-end w-full px-4">
+                <h2 className="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">LINKS</h2>
                 <nav className="list-none mb-10">
                 <li>
-                    <a className="text-gray-600 hover:text-gray-800">First Link</a>
+                    <Link to="/new-post">
+                    <span  className="text-sm text-gray-600 ">New Blogs</span>
+                    </Link>
                 </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Second Link</a>
-                </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Third Link</a>
-                </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Fourth Link</a>
-                </li>
+                
                 </nav>
             </div>
-            <div className="lg:w-1/4 md:w-1/2 w-full px-4">
-                <h2 className="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">CATEGORIES</h2>
-                <nav className="list-none mb-10">
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">First Link</a>
-                </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Second Link</a>
-                </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Third Link</a>
-                </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Fourth Link</a>
-                </li>
-                </nav>
-            </div>
-            <div className="lg:w-1/4 md:w-1/2 w-full px-4">
-                <h2 className="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">CATEGORIES</h2>
-                <nav className="list-none mb-10">
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">First Link</a>
-                </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Second Link</a>
-                </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Third Link</a>
-                </li>
-                <li>
-                    <a className="text-gray-600 hover:text-gray-800">Fourth Link</a>
-                </li>
-                </nav>
-            </div>
+            
             <div className="lg:w-1/4 md:w-1/2 w-full px-4">
                 <h2 className="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">SUBSCRIBE</h2>
                 <div className="flex xl:flex-nowrap md:flex-nowrap lg:flex-wrap flex-wrap justify-center items-end md:justify-start">
@@ -64,7 +26,7 @@ const Footer = () => {
                     <label htmlFor="footer-field" className="leading-7 text-sm text-gray-600">Placeholder</label>
                     <input type="text" id="footer-field" name="footer-field" className="w-full bg-gray-100 bg-opacity-50 rounded border border-gray-300 focus:bg-transparent focus:ring-2 focus:ring-indigo-200 focus:border-indigo-500 text-base outline-none text-gray-700 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out"/>
                 </div>
-                <button className="lg:mt-2 xl:mt-0 flex-shrink-0 inline-flex text-white bg-indigo-500 border-0 py-2 px-6 focus:outline-none hover:bg-indigo-600 rounded">Button</button>
+                <button className="lg:mt-2 xl:mt-0 flex-shrink-0 inline-flex text-white bg-[#963F2D] border-0 py-2 px-6 focus:outline-none rounded">Button</button>
                 </div>
                 <p className="text-gray-500 text-sm mt-2 md:text-left text-center">Bitters chicharrones fanny pack
                 
@@ -72,16 +34,14 @@ const Footer = () => {
             </div>
             </div>
         </div>
-        <div className="bg-gray-100">
+        <div className="bg-gray-100 mt-7">
             <div className="container px-5 py-6 mx-auto flex items-center sm:flex-row flex-col">
             <a className="flex title-font font-medium items-center md:justify-start justify-center text-gray-900">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" className="w-10 h-10 text-white p-2 bg-indigo-500 rounded-full" viewBox="0 0 24 24">
-                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-                </svg>
-                <span className="ml-3 text-xl">NewsBlogs</span>
+                <img src="favicon.svg" className="h-9 w-9 shadow m-2 p-1 rounded-full" alt="" />
+                <span className="ml-2 text-xl">NewsBlogs</span>
             </a>
             <p className="text-sm text-gray-500 sm:ml-6 sm:mt-0 mt-4">© 2026 NewsBlogs —
-                <a href="https://twitter.com/knyttneve" rel="noopener noreferrer" className="text-gray-600 ml-1" target="_blank">@shivam-099</a>
+                <a href="" className="text-gray-600 ml-1">@shivam-099</a>
             </p>
             <span className="inline-flex sm:ml-auto sm:mt-0 mt-4 justify-center sm:justify-start">
                 <a className="text-gray-500"><FaGithub className="text-xl" /></a>
