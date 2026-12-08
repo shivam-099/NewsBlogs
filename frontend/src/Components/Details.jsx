@@ -43,12 +43,9 @@ const Details = ({data}) => {
             </div>
           </div>
 
-          <div className="my-10">
+          <div className="my-7">
             <div className="overflow-hidden rounded-xl">
               <img className="w-full h-[300px] sm:h-[420px] md:h-[550px] object-cover hover:scale-[1.02] transition-transform duration-700" src={selectedNews?.image} alt=""/>
-            </div>
-            <div className="flex justify-between items-center mt-4">
-              <span className="text-[10px] uppercase tracking-[0.2em] text-gray-400">Featured Story</span>
             </div>
           </div>
 
@@ -60,7 +57,7 @@ const Details = ({data}) => {
           <p className="w-5/6 text-md text-gray-600 mr-16 mt-4 tracking-wider text-right italic">{selectedNews.short_description}</p>
         </div>
 
-        <div className="flex gap-10 mt-10 ">
+        <div className="flex gap-10 mt-5 ">
 
           <article className="flex-1">
             <p className="mt-8 text-lg leading-[2] text-gray-700 first-letter:text-4xl first-letter:font-bold first-letter: ">{selectedNews?.content}</p>
@@ -111,7 +108,7 @@ const Details = ({data}) => {
               <div>
                 <h3 className="font-serif text-2xl">{selectedNews?.author}</h3>
                 <p className="text-sm text-gray-500 mt-1">Exploring technology, development and ideas.</p>
-                <button className="text-sm border rounded-full px-3 py-1 mt-2 text-red-500 border-red-300 hover:text-white hover:bg-red-500">Delete this Blog</button>
+                <button className="text-sm border rounded-full px-3 py-1 mt-2 text-red-500 border-red-300 hover:text-white hover:bg-red-400">Delete this Blog</button>
               </div>
             </div>
             <div className="flex flex-col gap-2">
