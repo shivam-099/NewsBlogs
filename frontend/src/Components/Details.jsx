@@ -7,6 +7,7 @@ const Details = () => {
   const {id} = useParams();
 
   const[refresh, setRefresh] = useState(false)
+  
   const[selectedNews, setSelectedNews] = useState([]);
   useEffect(() => {
     fetch(`http://127.0.0.1:8000/api/news/${id}`,{
