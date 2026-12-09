@@ -6,7 +6,7 @@ const NewPost = () => {
     <div className="p-7 bg-slate-50/40 h-screen">
         <NewPostHeader />
         <div className="px-7 py-7 ">
-            <Form />
+          <Form />
         </div>
     </div>
   )

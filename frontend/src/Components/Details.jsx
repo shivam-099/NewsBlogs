@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { MdKeyboardArrowLeft } from "react-icons/md";
 import { Link, useParams } from "react-router";
 
-const Details = ({data}) => {
+const Details = () => {
 
   const {id} = useParams();
 
@@ -16,9 +16,6 @@ const Details = ({data}) => {
     .then((resp) => setSelectedNews(resp));
   },[refresh])
 
-  // const selectedNews = data.find(
-  //   (item) => item.id === Number(id)
-  // );
 
   return (
     <div className="bg-gray-50">
@@ -45,13 +42,11 @@ const Details = ({data}) => {
 
           <div className="my-7">
             <div className="overflow-hidden rounded-xl">
-              <img className="w-full h-[300px] sm:h-[420px] md:h-[550px] object-cover hover:scale-[1.02] transition-transform duration-700" src={selectedNews?.image} alt=""/>
+              <img className="w-full h-[550px] object-cover hover:scale-[1.02] transition-transform duration-700" src={selectedNews?.image} alt=""/>
             </div>
           </div>
 
         </div>
-
-        {/* <p className="text-xs text-gray-500 mt-4 tracking-wider text-right italic">Exploring the evolving relationship between humans and AI.</p> */}
 
         <div className="flex justify-end">
           <p className="w-5/6 text-md text-gray-600 mr-16 mt-4 tracking-wider text-right italic">{selectedNews.short_description}</p>
