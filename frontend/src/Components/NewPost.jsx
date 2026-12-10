@@ -6,12 +6,18 @@ const NewPost = () => {
   
   const[refresh, setRefresh] = useState(false)
   const handleSaveBlogs = (title, author, genre, short_description, content, image) => {
+
+    const formData = new FormData();
+    formData.append("title",title);
+    formData.append("author",author);
+    formData.append("genre",genre);
+    formData.append("short_description",short_description);
+    formData.append("content",content);
+    formData.append("image",image);
+
       fetch("http://127.0.0.1:8000/api/news/",{
       method:"POST",
-      body:JSON.stringify({title, author, genre, short_description, content}),
-      headers: {
-        "Content-Type" : "application/json"
-      }
+      body:formData
     }).then(resp => resp.json()).then(resp => setRefresh(!refresh))
     }
 

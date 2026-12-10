@@ -22,10 +22,9 @@ const Details = ({onDelete}) => {
     alert("Blog deleted successfully")
   }
 
-
   return (
     <div className="bg-gray-50">
-      <SakuraRain count={70} wind={0.25} />
+      {/* <SakuraRain count={70} wind={0.25} /> */}
       <main className="px-[10%] py-8">
         <div className="px-12">
           <div className="border-b border-gray-300 pb-7">

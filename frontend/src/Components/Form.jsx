@@ -8,7 +8,8 @@ const Form = ({onSave}) => {
   const [genre, setGenre] = useState("");
   const [short_description, setShort_description] = useState("");
   const [content, setContent] = useState("");
-  const [image, setImage] = useState("");
+  const [image, setImage] = useState(null);
+
 
   const clearForm = () => {
     setTitle("");
@@ -16,18 +17,18 @@ const Form = ({onSave}) => {
     setGenre("");
     setShort_description("");
     setContent("");
-    setImage("");
+    setImage(null);
   }
 
   const handleSaveNews = () => {
     try{
       onSave(title, author, genre, short_description, content, image);
       alert("save done.");
+      clearForm();
     }
     catch (err) {
       alert("something went wrong !")
     }
-    clearForm()
   }
   
   return (
@@ -86,7 +87,8 @@ const Form = ({onSave}) => {
               </label>
 
               <div className="border rounded-lg py-4 px-10 cursor-pointer">
-                <input id="image" value={image} onChange={(e) => setImage(e.target.value)} type="file" accept="image/*" />
+                <input id="image" onChange={(e) => setImage(e.target.files[0])} type="file" accept="image/*" />
+     
               </div>
             </div>
           </div>

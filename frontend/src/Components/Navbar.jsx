@@ -18,11 +18,11 @@ const Navbar = () => {
 
         <nav className="uppercase flex items-center gap-8 font-semibold text-md text-gray-800">
             <a className="text-[#963F2D]" href="">Home</a>
-            <a href="">Lifestyle</a>
-            <a href="">fashion</a>
-            <a href="">travel</a>
-            <a href="">foods</a>
-            <a href="">sports</a>
+            <a className="hover:text-[#963F2D]" href="">Lifestyle</a>
+            <a className="hover:text-[#963F2D]" href="">fashion</a>
+            <a className="hover:text-[#963F2D]" href="">travel</a>
+            <a className="hover:text-[#963F2D]" href="">foods</a>
+            <a className="hover:text-[#963F2D]" href="">sports</a>
         </nav>
         <nav className="flex items-center gap-3">
             <a href=""><LuFacebook /></a>
