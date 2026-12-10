@@ -9,7 +9,7 @@ const Post = ({data}) => {
     {
       data.map((news,index) => (
         <div key={index} className="w-4/6 border-b">
-        <Link to={`/full-news/${news.id}`} element={<Details  />} className="w-/12 border-b">
+        <Link to={`/full-news/${news.id}`} element={<Details />} className="w-/12 border-b">
           <div className="flex flex-col py-10 gap-6 ">
             <h4 className="font-serif font-bold text-xl bg-gray-100 px-5 py-3 rounded tracking-[0.25rem] uppercase -mb-2">{news.genre} :</h4>
             <h1 className="text-5xl font-semibold tracking-[0.25rem] uppercase font-serif">{news.title}</h1>

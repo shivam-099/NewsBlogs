@@ -1,13 +1,13 @@
 import { useEffect, useState } from "react";
 import { MdKeyboardArrowLeft } from "react-icons/md";
 import { Link, useParams } from "react-router";
+import { SakuraRain } from "sakura-rain/react";
 
-const Details = () => {
+const Details = ({onDelete}) => {
 
-  const {id} = useParams();
+  const { id } = useParams();
 
-  const[refresh, setRefresh] = useState(false)
-  
+  const[refresh, setRefresh] = useState(false);
   const[selectedNews, setSelectedNews] = useState([]);
   useEffect(() => {
     fetch(`http://127.0.0.1:8000/api/news/${id}`,{
@@ -17,9 +17,15 @@ const Details = () => {
     .then((resp) => setSelectedNews(resp));
   },[refresh])
 
+  const handleDelete = (id) => {
+    onDelete(id);
+    alert("Blog deleted successfully")
+  }
+
 
   return (
     <div className="bg-gray-50">
+      <SakuraRain count={70} wind={0.25} />
       <main className="px-[10%] py-8">
         <div className="px-12">
           <div className="border-b border-gray-300 pb-7">
@@ -104,7 +110,7 @@ const Details = () => {
               <div>
                 <h3 className="font-serif text-2xl">{selectedNews?.author}</h3>
                 <p className="text-sm text-gray-500 mt-1">Exploring technology, development and ideas.</p>
-                <button className="text-sm border rounded-full px-3 py-1 mt-2 text-red-500 border-red-300 hover:text-white hover:bg-red-400">Delete this Blog</button>
+                <button onClick={() => handleDelete(selectedNews.id)} className="text-sm border rounded-full px-3 py-1 mt-2 text-red-500 border-red-300 hover:text-white hover:bg-red-400">Delete this Blog</button>
               </div>
             </div>
             <div className="flex flex-col gap-2">
