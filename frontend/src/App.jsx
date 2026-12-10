@@ -8,7 +8,7 @@ const App = () => {
 
   const[refresh, setRefresh] = useState(false)
   const deleteBlog = (id) => {
-    fetch(`http://127.0.0.1:8000/api/news/${id}`,{
+    fetch(`http://127.0.0.1:8000/api/news/${id}/`,{
       method:"DELETE"
     }).then(resp => setRefresh(!refresh));
   }

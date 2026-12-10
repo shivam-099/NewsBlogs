@@ -10,7 +10,6 @@ const Form = ({onSave}) => {
   const [content, setContent] = useState("");
   const [image, setImage] = useState(null);
 
-
   const clearForm = () => {
     setTitle("");
     setAuthor("");
@@ -24,6 +23,7 @@ const Form = ({onSave}) => {
     try{
       onSave(title, author, genre, short_description, content, image);
       alert("save done.");
+      // window.location.reload();
       clearForm();
     }
     catch (err) {
@@ -86,8 +86,8 @@ const Form = ({onSave}) => {
                 Featured Image <span className="text-[#963F2D]">*</span>
               </label>
 
-              <div className="border rounded-lg py-4 px-10 cursor-pointer">
-                <input id="image" onChange={(e) => setImage(e.target.files[0])} type="file" accept="image/*" />
+              <div className="border rounded-lg py-4 px-10 ">
+                <input id="image" className="w-fit cursor-pointer" onChange={(e) => setImage(e.target.files[0])} type="file" accept="image/*" />
      
               </div>
             </div>

@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
 import { MdKeyboardArrowLeft } from "react-icons/md";
-import { Link, useParams } from "react-router";
-import { SakuraRain } from "sakura-rain/react";
+import { Link, useNavigate, useParams } from "react-router";
+// import { SakuraRain } from "sakura-rain/react";
 
 const Details = ({onDelete}) => {
 
   const { id } = useParams();
+  const navigate = useNavigate();
 
   const[refresh, setRefresh] = useState(false);
   const[selectedNews, setSelectedNews] = useState([]);
@@ -18,8 +19,14 @@ const Details = ({onDelete}) => {
   },[refresh])
 
   const handleDelete = (id) => {
-    onDelete(id);
-    alert("Blog deleted successfully")
+    try {
+      onDelete(id);
+      alert("Blog deleted successfully")
+      navigate("/");
+    }
+    catch (error) {
+      alert("Failed to delete blog")
+    }
   }
 
   return (
