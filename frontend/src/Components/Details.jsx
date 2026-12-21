@@ -70,11 +70,6 @@ const Details = ({onDelete}) => {
           <article className="flex-1">
             <p className="mt-8 text-lg leading-[2] text-gray-700 first-letter:text-4xl first-letter:font-bold first-letter: ">{selectedNews?.content}</p>
 
-            <p className="text-lg leading-[2] text-gray-700 mt-8">Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque alias esse modi quod sint, repellendus voluptatem dolore aut in soluta impedit aliquam tempora maxime! Debitis fuga quibusdam asperiores beatae nulla.</p>
-
-            <p className="text-lg leading-[2] text-gray-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit, excepturi natus! Ipsam distinctio quia beatae id harum quo ad magni amet dicta unde quam, natus dolorum, omnis temporibus placeat.</p>
-
-            <p className="text-lg leading-[2] text-gray-700 mt-8">The future is not something we simply wait for. It is something we build through our decisions, creativity, and willingness to explore new possibilities.</p>
           </article>
 
           <nav className="flex-1 ">
@@ -116,7 +111,10 @@ const Details = ({onDelete}) => {
               <div>
                 <h3 className="font-serif text-2xl">{selectedNews?.author}</h3>
                 <p className="text-sm text-gray-500 mt-1">Exploring technology, development and ideas.</p>
-                <button onClick={() => handleDelete(selectedNews.id)} className="text-sm border rounded-full px-3 py-1 mt-2 text-red-500 border-red-300 hover:text-white hover:bg-red-400">Delete this Blog</button>
+                <div className="space-x-2 mt-3">
+                  <button onClick={() => handleDelete(selectedNews.id)} className="text-xs border rounded-full px-5 py-2 text-red-500 border-red-300 hover:text-white hover:bg-red-400">Delete this Blog</button>
+                  <button className="text-xs border rounded-full px-5 py-2 border border-blue-400 text-blue-500 hover:text-white hover:bg-blue-400 ">Edit this Blog</button>
+                </div>
               </div>
             </div>
             <div className="flex flex-col gap-2">
